@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>AK Think Caterings</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <div class="catering-wrapper">
+      <div class="container">
+        <div class="header">
+          <h1>AK THINK <span>CATERINGS</span></h1>
+          <p>Premium Catering for Events &amp; Gatherings</p>
+        </div>
+
+        <div class="mini-menu">
+          <h3>Our Specialties</h3>
+          <ul>
+            <li><span>• Corporate Buffets &amp; Lunches</span><span>★ High Quality</span></li>
+            <li><span>• Weddings &amp; Private Galas</span><span>★ Full Service</span></li>
+            <li><span>• Gourmet Boxed Meals</span><span>★ Seamless Delivery</span></li>
+          </ul>
+        </div>
+
+        <form id="quoteForm">
+          <div class="form-group">
+            <label for="name">Name / Company</label>
+            <input type="text" id="name" required placeholder="Your name" />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" required placeholder="Contact number" />
+          </div>
+
+          <div class="form-group form-row">
+            <div class="form-col">
+              <label for="date">Event Date</label>
+              <input type="date" id="date" required />
+            </div>
+            <div class="form-col">
+              <label for="guests">Guests</label>
+              <input type="number" id="guests" min="10" placeholder="e.g. 50" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="details">Menu Notes / Preferences</label>
+            <textarea id="details" rows="3" placeholder="Veg/Non-Veg preferences, specific cuisines, etc..."></textarea>
+          </div>
+
+          <button type="submit" id="submitBtn" class="btn">Check Availability &amp; Get Quote</button>
+
+          <div id="formMsg" class="form-msg" hidden></div>
+        </form>
+
+        <footer>&copy; 2026 AK Think Caterings. Fast Response Guaranteed.</footer>
+      </div>
+    </div>
+  </body>
+</html>

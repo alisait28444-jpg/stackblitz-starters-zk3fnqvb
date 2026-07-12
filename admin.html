@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>AK Think Caterings — Admin</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <div class="dashboard-card">
+      <div class="header">
+        <h1>AK THINK <span>CATERINGS</span><br />Order Dashboard</h1>
+        <button class="refresh-btn" id="refreshBtn">Refresh</button>
+      </div>
+      <div class="stats-row" id="statsRow">
+        <div class="stat-box">
+          <span class="stat-num" id="statTotal">—</span>
+          <span class="stat-label">Total Orders</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" id="statGuests">—</span>
+          <span class="stat-label">Total Guests</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" id="statToday">—</span>
+          <span class="stat-label">Today</span>
+        </div>
+      </div>
+      <div class="search-row">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search by name, phone, or notes..."
+        />
+      </div>
+      <div id="ordersContainer" class="orders-container">
+        <div class="status-msg">Loading catering orders...</div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay" hidden>
+      <div class="modal">
+        <div class="modal-header">
+          <h2 id="modalTitle">Order Details</h2>
+          <button class="modal-close" id="modalClose">&times;</button>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+        <div class="modal-footer">
+          <button class="btn-danger" id="deleteBtn">Delete Order</button>
+          <button class="btn-secondary" id="cancelBtn">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="admin.js"></script>
+  </body>
+</html>
